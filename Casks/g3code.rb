@@ -1,6 +1,6 @@
 cask "g3code" do
-  version "0.1.15"
-  sha256 "d6635a87e24c09d83c77de7ebdf24356196c8572b1c94932e91713116ea8a72b"
+  version "0.1.16"
+  sha256 "cb24b3cf2ab626e7209e4841b581123e2253915a150b938a3ba2e65b91a84940"
 
   url "https://github.com/gregor-tokarev/g3code/releases/download/v#{version}/G3-Code-#{version}-macos-arm64.dmg"
   name "G3 Code"
